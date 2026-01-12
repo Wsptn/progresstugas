@@ -1,0 +1,87 @@
+/* style.css */
+
+/* 1. Variabel Warna & Font Global */
+:root {
+    --primary-bg: #4e73df;
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --bg-color: #f3f4f6;
+    --card-radius: 15px;
+}
+
+body {
+    background: var(--bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+/* 2. Styling untuk Kartu (Glassmorphism effect) */
+.card {
+    border: none;
+    border-radius: var(--card-radius);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* Efek saat mouse diarahkan ke kartu dashboard */
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background: transparent;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    font-weight: 600;
+    color: #4a5568;
+}
+
+/* 3. Styling Tombol */
+.btn-primary {
+    background: var(--primary-gradient);
+    border: none;
+    box-shadow: 0 4px 6px rgba(50, 50, 93, 0.11), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    box-shadow: 0 7px 14px rgba(50, 50, 93, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* 4. Styling Khusus Login Page (Background penuh) */
+body.login-page {
+    background: var(--primary-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 5. Styling Quote Box */
+.quote-card {
+    background: linear-gradient(to right, #ffffff, #f8f9fa);
+    border-left: 5px solid #764ba2;
+}
+
+.quote-text {
+    font-style: italic;
+    color: #555;
+}
+
+/* 6. Animasi Masuk (Fade In) */
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 7. Tabel Custom */
+.table thead {
+    background: #e2e8f0;
+    color: #2d3748;
+}
+.table-hover tbody tr:hover {
+    background-color: #edf2f7;
+}
